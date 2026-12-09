@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts | Dota 2 Stats Hub</title>
+  <meta name="description" content="Contact details, a feedback form, project details and the data sources for the Dota 2 Stats Hub.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&amp;family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/logo.svg" width="36" height="36" alt="">Dota 2 Stats Hub</a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heroes.html">Heroes</a></li>
+        <li><a href="items.html">Items</a></li>
+        <li><a href="learn.html">Guide</a></li>
+        <li><a href="contacts.html" aria-current="page">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <div class="wrap">
+      <section class="page-head">
+        <h1>Contacts</h1>
+        <p class="lead">Spotted a mistake, want a different statistic, or have a question about the project? Write to me or use the form.</p>
+      </section>
+
+      <section class="block split" aria-labelledby="reach">
+        <div>
+          <h2 id="reach">Get in touch</h2>
+          <!-- EDIT: replace the fictional contact details with your own, or keep them fictional -->
+          <ul class="contact-list">
+            <li><img src="images/icon-mail.svg" width="24" height="24" alt=""><span><strong>Email</strong><a href="mailto:hello@dota2statshub.example">hello@dota2statshub.example</a></span></li>
+            <li><img src="images/icon-phone.svg" width="24" height="24" alt=""><span><strong>Phone</strong><a href="tel:+77000000000">+7 (700) 000-00-00</a></span></li>
+            <li><img src="images/icon-pin.svg" width="24" height="24" alt=""><span><strong>Address</strong>12 Roshan Street, Astana, Kazakhstan<br><span class="muted small">Fictional address for this project</span></span></li>
+            <li><img src="images/icon-book.svg" width="24" height="24" alt=""><span><strong>Project details</strong>Dota 2 Stats Hub, Final Exam Project 2026<br>Author: Alikhan Kair<br>Student ID: 20260883</span></li>
+            <li><img src="images/icon-clock.svg" width="24" height="24" alt=""><span><strong>Last updated</strong>9 December 2026, with hero data from 7 December 2026 (patch 7.42a)</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2 id="feedback">Send feedback</h2>
+          <form id="feedback-form" class="fields" action="#" method="post" novalidate>
+            <label for="fb-name">Your name<input id="fb-name" name="name" type="text" required autocomplete="name"></label>
+            <label for="fb-email">Your email<input id="fb-email" name="email" type="email" required autocomplete="email"></label>
+            <label for="fb-topic">What is your feedback about?
+              <select id="fb-topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option>Hero statistics</option>
+                <option>Item statistics</option>
+                <option>Guide and history</option>
+                <option>Design of the site</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>How useful was the site?</legend>
+              <div class="stars">
+                <label><input type="radio" name="rating" value="1" required>1 (not useful)</label>
+                <label><input type="radio" name="rating" value="2">2</label>
+                <label><input type="radio" name="rating" value="3">3</label>
+                <label><input type="radio" name="rating" value="4">4</label>
+                <label><input type="radio" name="rating" value="5">5 (very useful)</label>
+              </div>
+            </fieldset>
+            <label for="fb-msg">Your message<textarea id="fb-msg" name="message" required></textarea></label>
+            <div><button class="btn" type="submit">Send feedback</button></div>
+          </form>
+          <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
+        </div>
+      </section>
+
+      <section class="block" id="sources" aria-labelledby="src-h">
+        <h2 id="src-h">Data sources</h2>
+        <ul class="contact-list">
+          <li><img src="images/icon-link.svg" width="24" height="24" alt=""><span><strong>Hero win and pick rates</strong>OpenDota public-match data, shown on <a href="https://www.dota2protips.com/heroes/meta">dota2protips.com</a>. Patch 7.42a, all ranks, 7 December 2026. Hero attributes from the <a href="https://www.opendota.com">OpenDota</a> API.</span></li>
+          <li><img src="images/icon-link.svg" width="24" height="24" alt=""><span><strong>Item statistics and the Lifestealer lane table</strong><a href="https://www.dotabuff.com">Dotabuff</a>. Copied from stored copies of its item and hero pages. Open the site for live values.</span></li>
+          <li><img src="images/icon-link.svg" width="24" height="24" alt=""><span><strong>Game and tournament information</strong><a href="https://www.dota2.com">Dota 2 official site</a> and the news sites listed at the bottom of the <a href="learn.html">Guide</a>.</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Dota 2 is a trademark of Valve Corporation. This is an independent student project and is not affiliated with Valve, Dotabuff or OpenDota.</p>
+      <p>Hero data: OpenDota public matches via dota2protips.com, patch 7.42a, 7 December 2026. Item data: Dotabuff. Details on the <a href="contacts.html#sources">Contacts page</a>.</p>
+      <p>Made by Alikhan Kair (student ID 20260883) for the Final Exam Project, 2026. Last updated 9 December 2026.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
